@@ -74,7 +74,9 @@
 ```sh
 docker build --no-cache -t cda-api-deployment-server:latest .
 trivy clean --all
-trivy image --ignore-policy .trivyignore cda-api-deployment-server:latest
+trivy image cda-api-deployment-server:latest
+# if .trivyignore has ignore list: 
+# trivy image --ignore-policy .trivyignore cda-api-deployment-server:latest
 ```
 
 - If there are any major vulnerabilities:
